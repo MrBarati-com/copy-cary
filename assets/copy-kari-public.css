@@ -1,0 +1,277 @@
+/* Styles for Copy Kari Shortcode */
+.copy-kari-container { 
+    position: relative; 
+    background-color: var(--ck-bg-color, #333); 
+    color: var(--ck-text-color, #fff); 
+    padding: 15px; 
+    border-radius: var(--ck-border-radius, 5px); 
+    max-width: var(--ck-max-width, 100%); 
+    margin: 20px auto; 
+    box-sizing: border-box; 
+}
+
+.copy-kari-content { 
+    margin: 0; 
+    padding: 0; 
+    white-space: pre-wrap; 
+    word-wrap: break-word; 
+    font-family: monospace, monospace; 
+    line-height: 1.8; 
+}
+
+.copy-kari-content-wrapper { 
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+
+.copy-kari-content-wrapper pre { 
+    margin: 0; 
+}
+
+.copy-kari-line-number { 
+    color: var(--ck-line-color, #888); 
+    margin-right: 10px; 
+    user-select: none; 
+    display: inline-block; 
+    width: 2em; 
+    text-align: right; 
+}
+
+/* دکمه‌های کپی و دانلود - در یک خط مجزا */
+.copy-kari-button-group { 
+    position: absolute; 
+    display: flex; 
+    gap: 8px; 
+    z-index: 2; 
+}
+
+.copy-kari-copy-btn, .copy-kari-download-btn { 
+    border: none; 
+    cursor: pointer; 
+    padding: 8px 12px; 
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.copy-kari-copy-btn:hover, .copy-kari-download-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* دکمه نمایش بیشتر - موقعیت مطلق در پایین مرکز - در خط جداگانه */
+.copy-kari-more-button-wrapper {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+    width: auto;
+    text-align: center;
+    pointer-events: auto;
+}
+
+.copy-kari-more-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    pointer-events: auto;
+}
+
+.copy-kari-more-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.copy-kari-full-content-data {
+    display: none;
+}
+
+/* Styles for Custom Boxes Shortcode */
+.my-boxes-container { 
+    position: relative; 
+    overflow: hidden; 
+    transition: all 0.3s ease; 
+    box-sizing: border-box; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    word-wrap: break-word;
+    word-break: break-word;
+    max-width: 100%;
+}
+
+.my-boxes-container * {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+.my-boxes-container:hover { 
+    transform: translateY(-2px); 
+    box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+}
+
+.my-boxes-button { 
+    cursor: pointer; 
+    transition: all 0.3s ease;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.my-boxes-button:hover { 
+    transform: translateY(-1px); 
+    filter: brightness(110%); 
+}
+
+.my-boxes-title, .my-boxes-content {
+    word-wrap: break-word;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+.my-boxes-image {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .copy-kari-container { 
+        max-width: var(--ck-max-width-mobile, 100%) !important; 
+        padding: 12px;
+    }
+    
+    .copy-kari-content-wrapper { 
+        padding-bottom: 0 !important;
+    }
+    
+    /* دکمه‌های کپی و دانلود در موبایل */
+    .copy-kari-button-group {
+        gap: 5px;
+    }
+    
+    .copy-kari-copy-btn, .copy-kari-download-btn {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+    
+    /* دکمه نمایش بیشتر در موبایل - همچنان در پایین مرکز */
+    .copy-kari-more-button-wrapper {
+        bottom: 10px;
+    }
+    
+    .copy-kari-more-btn {
+        min-width: 120px;
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+
+    .my-boxes-container { 
+        margin: 10px !important; 
+        padding: 15px !important; 
+        overflow-x: hidden !important;
+    }
+    
+    .my-boxes-container .my-boxes-title { 
+        margin-bottom: 10px !important; 
+        word-wrap: break-word !important;
+        word-break: break-word !important;
+    }
+    
+    .my-boxes-container .my-boxes-content { 
+        margin-bottom: 15px !important; 
+        word-wrap: break-word !important;
+        word-break: break-word !important;
+    }
+    
+    .my-boxes-container .my-boxes-button { 
+        padding: 10px 20px !important; 
+        max-width: 100% !important;
+        word-wrap: break-word !important;
+    }
+}
+
+/* Tablet Styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .copy-kari-container {
+        padding: 13px;
+    }
+    
+    /* دکمه نمایش بیشتر در تبلت */
+    .copy-kari-more-button-wrapper {
+        bottom: 10px;
+    }
+    
+    .copy-kari-more-btn {
+        min-width: 140px;
+    }
+}
+
+/* جلوگیری از تداخل دکمه‌ها با محتوا */
+.copy-kari-container .copy-kari-button-group.top {
+    top: 10px;
+}
+
+.copy-kari-container .copy-kari-button-group.bottom {
+    bottom: 10px;
+}
+
+/* اطمینان از قرارگیری دکمه نمایش بیشتر در خط جداگانه */
+.copy-kari-container:has(.copy-kari-more-button-wrapper) .copy-kari-content-wrapper {
+    min-height: 100px;
+}
+
+/* بهبود accessibility */
+.copy-kari-copy-btn:focus,
+.copy-kari-download-btn:focus,
+.copy-kari-more-btn:focus,
+.my-boxes-button:focus {
+    outline: 3px solid #0073aa;
+    outline-offset: 2px;
+}
+
+/* بهبود تجربه کاربری */
+.copy-kari-copy-btn:active,
+.copy-kari-download-btn:active,
+.copy-kari-more-btn:active {
+    transform: scale(0.98);
+}
+
+/* Loading state */
+.copy-kari-container.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Animation for showing more content */
+@keyframes fadeInContent {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.copy-kari-content-wrapper[aria-expanded="true"] {
+    animation: fadeInContent 0.3s ease-in-out;
+}
+
+/* Print styles */
+@media print {
+    .copy-kari-button-group,
+    .copy-kari-more-button-wrapper {
+        display: none !important;
+    }
+    
+    .copy-kari-container {
+        border: 1px solid #000;
+        page-break-inside: avoid;
+    }
+}
